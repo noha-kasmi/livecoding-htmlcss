@@ -5,9 +5,10 @@ body{
     background-color: rgba(241, 233, 223, 0.758);
 }
 .body-sec{   
-    margin: 5px;
+    margin: 6px;
     display: flex;
     flex-direction: row;
+
 }
 .top-part{
     display: flex;
